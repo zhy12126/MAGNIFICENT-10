@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-24T01:22:23Z",
+  "updatedAt": "2026-11-29T08:45:48Z",
   "companies": {
     "NVDA": {
       "status": "ready",
@@ -719,10 +719,10 @@
       "status": "ready",
       "company": "SK hynix",
       "fiscalPeriodEnd": "2026-09-30",
-      "revenueTTM": 200030578179.28766,
-      "operatingCashflowTTM": 123873856588.5949,
-      "fcfTTM": 91383457448.18576,
-      "netIncomeTTM": 140295132300.62036,
+      "revenueTTM": 201917058303.00946,
+      "operatingCashflowTTM": 125042105815.4391,
+      "fcfTTM": 92245291062.23682,
+      "netIncomeTTM": 141618249900.6846,
       "fcfMarginTTM": 0.45684743942637934,
       "fcfMargin3yMedian": 0.19840848634054134,
       "fcfMarginCycleMedian": 0.1700322890998682,
@@ -734,47 +734,13 @@
       "equityRiskPremium": 0.05,
       "reportingCurrency": "KRW",
       "modelCurrency": "USD",
-      "fxRateToUsd": 0.0007426772135534239,
+      "fxRateToUsd": 0.0007496813716899559,
       "beta": 2.466,
       "costOfEquity": 0.16580000000000003,
       "rationale": "DRAM 与 NAND 周期显著，TTM 权重 35%，三年中位数权重 65%。",
       "source": "Yahoo Finance 000660.KS K-IFRS statements; FY2021 cycle input from Korean DART annual report; KRW translated at latest KRW/USD",
       "sourceUrl": null,
-      "availableFrom": "2026-11-14",
-      "analystConsensus": {
-        "source": "Alpha Vantage EARNINGS_ESTIMATES",
-        "updatedAt": "2026-11-25T11:36:09.285994Z",
-        "basisPeriodEnd": "2026-09-30",
-        "revenueCagr": 0.857953505710642,
-        "next12MonthGrowth": 0.9273926730703499,
-        "suspectFiscalYearLabel": false,
-        "growthPath": [
-          0.9273926730703499,
-          0.6449284487135666,
-          0.36246422435678327,
-          0.08,
-          0.06
-        ],
-        "consensusYears": 1,
-        "farGrowth": {
-          "year4": 0.08,
-          "year5": 0.06,
-          "basis": "company-specific"
-        },
-        "analystCount": 39,
-        "estimates": [
-          {
-            "periodEnd": "2026-12-31",
-            "revenue": 270555009932.77103,
-            "analystCount": 39
-          },
-          {
-            "periodEnd": "2027-12-31",
-            "revenue": 434222371658.6252,
-            "analystCount": 46
-          }
-        ]
-      }
+      "availableFrom": "2026-11-14"
     },
     "NFLX": {
       "status": "ready",
