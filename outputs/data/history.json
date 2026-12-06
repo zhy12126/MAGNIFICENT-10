@@ -3,42 +3,6 @@
   "stocks": {
     "NVDA": [
       {
-        "date": "2021-11-26",
-        "price": 31.503,
-        "pe": 6.0745,
-        "pcf": 6.123,
-        "ps": 2.0538,
-        "ttmPeriodEnd": "2021-10-31",
-        "ttmAvailableFrom": "2021-11-22"
-      },
-      {
-        "date": "2021-11-29",
-        "price": 33.376,
-        "pe": 6.4357,
-        "pcf": 6.487,
-        "ps": 2.1759,
-        "ttmPeriodEnd": "2021-10-31",
-        "ttmAvailableFrom": "2021-11-22"
-      },
-      {
-        "date": "2021-11-30",
-        "price": 32.676,
-        "pe": 6.3007,
-        "pcf": 6.351,
-        "ps": 2.1303,
-        "ttmPeriodEnd": "2021-10-31",
-        "ttmAvailableFrom": "2021-11-22"
-      },
-      {
-        "date": "2021-12-01",
-        "price": 31.435,
-        "pe": 6.0614,
-        "pcf": 6.1098,
-        "ps": 2.0493,
-        "ttmPeriodEnd": "2021-10-31",
-        "ttmAvailableFrom": "2021-11-22"
-      },
-      {
         "date": "2021-12-02",
         "price": 32.126,
         "pe": 6.1946,
@@ -11304,43 +11268,48 @@
         "pcf": 27.3497,
         "ps": 12.129,
         "ttmPeriodEnd": "2026-07-26",
-        "ttmAvailableFrom": "2026-08-26",
-        "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
+        "ttmAvailableFrom": "2026-08-26"
       },
       {
         "date": "2026-11-30",
         "price": 152.55,
-        "pe": 19.3127,
+        "pe": 19.3126,
         "pcf": 27.7241,
         "ps": 12.295,
         "ttmPeriodEnd": "2026-07-26",
-        "ttmAvailableFrom": "2026-08-26",
-        "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
+        "ttmAvailableFrom": "2026-08-26"
+      },
+      {
+        "date": "2026-12-01",
+        "price": 156.67,
+        "pe": 19.8342,
+        "pcf": 28.4728,
+        "ps": 12.6271,
+        "ttmPeriodEnd": "2026-07-26",
+        "ttmAvailableFrom": "2026-08-26"
       },
       {
         "date": "2026-12-02",
-        "price": 151.88,
-        "pe": 19.2279,
-        "pcf": 27.6023,
-        "ps": 12.241,
+        "price": 151.72,
+        "pe": 19.2076,
+        "pcf": 27.5732,
+        "ps": 12.2281,
         "ttmPeriodEnd": "2026-07-26",
-        "ttmAvailableFrom": "2026-08-26",
-        "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
+        "ttmAvailableFrom": "2026-08-26"
       },
       {
         "date": "2026-12-03",
         "price": 150.57,
-        "pe": 19.0621,
+        "pe": 19.062,
         "pcf": 27.3642,
         "ps": 12.1354,
         "ttmPeriodEnd": "2026-07-26",
-        "ttmAvailableFrom": "2026-08-26",
-        "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
+        "ttmAvailableFrom": "2026-08-26"
       },
       {
         "date": "2026-12-04",
         "price": 138.81,
-        "pe": 17.5733,
+        "pe": 17.5732,
         "pcf": 25.227,
         "ps": 11.1876,
         "ttmPeriodEnd": "2026-07-26",
@@ -213657,8 +213626,8 @@
       }
     ]
   },
-  "updatedAt": "2026-12-05T03:42:55Z",
-  "backfillUpdatedAt": "2026-11-29",
+  "updatedAt": "2026-12-06T08:54:07Z",
+  "backfillUpdatedAt": "2026-12-06",
   "backfillErrors": {},
   "methodology": "For each trading date: EOD close divided by the latest already-filed rolling-four-quarter EPS, operating cash flow per share, and revenue per share. Per-share denominators use the average diluted weighted shares of the same four quarters.",
   "priceSources": {
