@@ -1213,15 +1213,15 @@
         "revenueLatestQuarterPriorYear": 11510307000.0,
         "analystConsensus": {
           "source": "Alpha Vantage EARNINGS_ESTIMATES",
-          "updatedAt": "2026-12-04T03:31:25.155252Z",
+          "updatedAt": "2026-12-10T17:12:51.679557Z",
           "basisPeriodEnd": "2026-09-30",
-          "revenueCagr": 0.10862539081835676,
-          "next12MonthGrowth": 0.10907508829204748,
+          "revenueCagr": 0.10859685587569534,
+          "next12MonthGrowth": 0.10904834919305184,
           "suspectFiscalYearLabel": false,
           "growthPath": [
-            0.10907508829204748,
-            0.106050058861365,
-            0.10302502943068251,
+            0.10904834919305184,
+            0.1060322327953679,
+            0.10301611639768396,
             0.1,
             0.08
           ],
@@ -1240,7 +1240,7 @@
             },
             {
               "periodEnd": "2027-12-31",
-              "revenue": 56583992500.0,
+              "revenue": 56582170240.0,
               "analystCount": 45
             }
           ]
@@ -1309,15 +1309,15 @@
         "revenueLatestQuarterPriorYear": 7078000000.0,
         "analystConsensus": {
           "source": "Alpha Vantage EARNINGS_ESTIMATES",
-          "updatedAt": "2026-12-04T03:31:38.391059Z",
+          "updatedAt": "2026-12-10T17:13:04.732381Z",
           "basisPeriodEnd": "2026-09-30",
-          "revenueCagr": 0.009808087246015784,
-          "next12MonthGrowth": 0.00998131079021447,
+          "revenueCagr": 0.007507503962212336,
+          "next12MonthGrowth": 0.007819765203681328,
           "suspectFiscalYearLabel": false,
           "growthPath": [
-            0.00998131079021447,
-            0.023320873860142984,
-            0.0366604369300715,
+            0.007819765203681328,
+            0.021879843469120884,
+            0.03593992173456044,
             0.05,
             0.04
           ],
@@ -1327,16 +1327,16 @@
             "year5": 0.04,
             "basis": "company-specific"
           },
-          "analystCount": 30,
+          "analystCount": 31,
           "estimates": [
             {
               "periodEnd": "2026-12-31",
-              "revenue": 27869395240.0,
-              "analystCount": 30
+              "revenue": 27868724200.0,
+              "analystCount": 31
             },
             {
               "periodEnd": "2027-12-31",
-              "revenue": 28123355710.0,
+              "revenue": 28043212290.0,
               "analystCount": 31
             }
           ]
@@ -1407,15 +1407,15 @@
         "displayScenarioCurrentMargin": 0.35,
         "analystConsensus": {
           "source": "Alpha Vantage EARNINGS_ESTIMATES",
-          "updatedAt": "2026-12-04T03:31:51.552950Z",
+          "updatedAt": "2026-12-10T17:13:18.610412Z",
           "basisPeriodEnd": "2026-09-30",
-          "revenueCagr": 0.6017321401092204,
-          "next12MonthGrowth": 0.6183586374088963,
+          "revenueCagr": 0.6086238307451584,
+          "next12MonthGrowth": 0.6249808502638783,
           "suspectFiscalYearLabel": false,
           "growthPath": [
-            0.6183586374088963,
-            0.4889057582725975,
-            0.35945287913629875,
+            0.6249808502638783,
+            0.4933205668425855,
+            0.36166028342129275,
             0.23,
             0.19
           ],
@@ -1425,17 +1425,17 @@
             "year5": 0.19,
             "basis": "company-specific"
           },
-          "analystCount": 30,
+          "analystCount": 33,
           "estimates": [
             {
               "periodEnd": "2026-12-31",
-              "revenue": 8550631299.0,
-              "analystCount": 30
+              "revenue": 8552740700.0,
+              "analystCount": 33
             },
             {
               "periodEnd": "2027-12-31",
-              "revenue": 13140330230.0,
-              "analystCount": 32
+              "revenue": 13211108920.0,
+              "analystCount": 34
             }
           ]
         },
@@ -1504,15 +1504,15 @@
         "displayScenarioTargetMargin": 0.16,
         "analystConsensus": {
           "source": "Alpha Vantage EARNINGS_ESTIMATES",
-          "updatedAt": "2026-12-04T03:32:04.712109Z",
+          "updatedAt": "2026-12-10T17:13:31.658869Z",
           "basisPeriodEnd": "2026-09-30",
-          "revenueCagr": 0.18200740097181223,
-          "next12MonthGrowth": 0.18692950925966567,
+          "revenueCagr": 0.18501938371845306,
+          "next12MonthGrowth": 0.19013559306709893,
           "suspectFiscalYearLabel": false,
           "growthPath": [
-            0.18692950925966567,
-            0.18461967283977712,
-            0.18230983641988857,
+            0.19013559306709893,
+            0.1867570620447326,
+            0.1833785310223663,
             0.18,
             0.14
           ],
@@ -1522,16 +1522,16 @@
             "year5": 0.14,
             "basis": "company-specific"
           },
-          "analystCount": 25,
+          "analystCount": 26,
           "estimates": [
             {
               "periodEnd": "2026-12-31",
-              "revenue": 91684644000.0,
-              "analystCount": 25
+              "revenue": 91799134240.0,
+              "analystCount": 26
             },
             {
               "periodEnd": "2027-12-31",
-              "revenue": 106582893730.0,
+              "revenue": 106922819940.0,
               "analystCount": 29
             }
           ]
@@ -1602,15 +1602,15 @@
         "displayScenarioCurrentMargin": -0.352,
         "analystConsensus": {
           "source": "Alpha Vantage EARNINGS_ESTIMATES",
-          "updatedAt": "2026-12-04T03:32:17.933227Z",
+          "updatedAt": "2026-12-10T17:13:44.710490Z",
           "basisPeriodEnd": "2026-08-31",
           "revenueCagr": 0.41546408088827635,
-          "next12MonthGrowth": 0.3857993337535153,
+          "next12MonthGrowth": 0.38580855220859434,
           "suspectFiscalYearLabel": false,
           "growthPath": [
-            0.3857993337535153,
-            0.31386622250234353,
-            0.24193311125117178,
+            0.38580855220859434,
+            0.3138723681390629,
+            0.24193618406953143,
             0.17,
             0.13
           ],
@@ -1624,7 +1624,7 @@
           "estimates": [
             {
               "periodEnd": "2027-05-31",
-              "revenue": 90462336210.0,
+              "revenue": 90463140760.0,
               "analystCount": 38
             },
             {
@@ -1725,5 +1725,6 @@
       "dataSource": "Finviz supplemental + Yahoo Finance EOD",
       "note": "数据口径：收盘价和实际交易日来自 Yahoo Finance EOD；Trailing P/E、P/CF、P/S 与历史曲线共用已披露财报 TTM 分母；Finviz 仅提供前瞻及企业价值补充指标。"
     }
-  ]
+  ],
+  "analystEstimatesUpdatedAt": "2026-12-10T17:13:57.773935Z"
 }
