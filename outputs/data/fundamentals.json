@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T09:48:53Z",
+  "updatedAt": "2026-12-21T07:15:21Z",
   "companies": {
     "NVDA": {
       "status": "ready",
@@ -719,10 +719,10 @@
       "status": "ready",
       "company": "SK hynix",
       "fiscalPeriodEnd": "2026-09-30",
-      "revenueTTM": 205389235531.61676,
-      "operatingCashflowTTM": 127192336985.00146,
-      "fcfTTM": 93831546338.36064,
-      "netIncomeTTM": 144053525387.52567,
+      "revenueTTM": 201935224012.9024,
+      "operatingCashflowTTM": 125053355378.19391,
+      "fcfTTM": 92253590020.28679,
+      "netIncomeTTM": 141630990756.08765,
       "fcfMarginTTM": 0.45684743942637934,
       "fcfMargin3yMedian": 0.19840848634054134,
       "fcfMarginCycleMedian": 0.1700322890998682,
@@ -734,47 +734,13 @@
       "equityRiskPremium": 0.05,
       "reportingCurrency": "KRW",
       "modelCurrency": "USD",
-      "fxRateToUsd": 0.0007625729352327779,
+      "fxRateToUsd": 0.0007497488176721068,
       "beta": 2.485,
       "costOfEquity": 0.16675,
       "rationale": "DRAM 与 NAND 周期显著，TTM 权重 35%，三年中位数权重 65%。",
       "source": "Yahoo Finance 000660.KS K-IFRS statements; FY2021 cycle input from Korean DART annual report; KRW translated at latest KRW/USD",
       "sourceUrl": null,
-      "availableFrom": "2026-11-14",
-      "analystConsensus": {
-        "source": "Alpha Vantage EARNINGS_ESTIMATES",
-        "updatedAt": "2026-12-16T13:40:55.125644Z",
-        "basisPeriodEnd": "2026-09-30",
-        "revenueCagr": 0.8460823451015016,
-        "next12MonthGrowth": 0.9178890503806192,
-        "suspectFiscalYearLabel": false,
-        "growthPath": [
-          0.9178890503806192,
-          0.6385927002537461,
-          0.35929635012687305,
-          0.08,
-          0.06
-        ],
-        "consensusYears": 1,
-        "farGrowth": {
-          "year4": 0.08,
-          "year5": 0.06,
-          "basis": "company-specific"
-        },
-        "analystCount": 38,
-        "estimates": [
-          {
-            "periodEnd": "2026-12-31",
-            "revenue": 278978024189.5657,
-            "analystCount": 38
-          },
-          {
-            "periodEnd": "2027-12-31",
-            "revenue": 442293373514.4531,
-            "analystCount": 46
-          }
-        ]
-      }
+      "availableFrom": "2026-11-14"
     },
     "NFLX": {
       "status": "ready",
@@ -1042,14 +1008,14 @@
     "ORCL": {
       "status": "ready",
       "company": "Oracle",
-      "fiscalPeriodEnd": "2026-08-31",
-      "revenueTTM": 71776000000.0,
-      "operatingCashflowTTM": 46940000000.0,
-      "fcfTTM": -28720000000.0,
-      "netIncomeTTM": 18920000000.0,
-      "fcfMarginTTM": -0.40013374944271063,
+      "fiscalPeriodEnd": "2026-11-30",
+      "revenueTTM": 77807000000.0,
+      "operatingCashflowTTM": 51281000000.0,
+      "fcfTTM": -43171000000.0,
+      "netIncomeTTM": 17743000000.0,
+      "fcfMarginTTM": -0.554847250247407,
       "fcfMargin3yMedian": -0.00686423108416523,
-      "normalizedFcfMargin": -0.3018163698530743,
+      "normalizedFcfMargin": -0.4178514954565966,
       "fcfMarginCycleMedian": 0.16955599151219122,
       "fcfMarginCycleYears": 7,
       "ttmWeight": 0.75,
@@ -1061,9 +1027,9 @@
       "fxRateToUsd": 1.0,
       "rationale": "AI 云基础设施资本开支快速上升，当前现金流率比过去成熟软件时期更具代表性。",
       "source": "Alpha Vantage INCOME_STATEMENT + CASH_FLOW（公司申报财报）",
-      "revenueTTMPriorYear": 59018000000.0,
-      "revenueLatestQuarter": 19345000000.0,
-      "revenueLatestQuarterPriorYear": 14926000000.0,
+      "revenueTTMPriorYear": 61017000000.0,
+      "revenueLatestQuarter": 22089000000.0,
+      "revenueLatestQuarterPriorYear": 16058000000.0,
       "displayScenarioTargetMargin": 0.17,
       "displayScenarioCurrentMargin": -0.352,
       "analystConsensus": {
@@ -1100,10 +1066,10 @@
           }
         ]
       },
-      "cashAndShortTermInvestmentsUsd": 36369000000.0,
+      "cashAndShortTermInvestmentsUsd": 33884000000.0,
       "totalDebtUsd": 0,
-      "equityValueAdjustmentUsd": 36369000000.0,
-      "balanceSheetPeriodEnd": "2026-08-31",
+      "equityValueAdjustmentUsd": 33884000000.0,
+      "balanceSheetPeriodEnd": "2026-11-30",
       "balanceSheetAdjustmentSource": "SEC Company Facts: cash + current marketable securities - debt"
     },
     "AXP": {
