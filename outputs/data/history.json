@@ -215256,7 +215256,7 @@
       }
     ]
   },
-  "updatedAt": "2026-12-22T03:23:52Z",
+  "updatedAt": "2026-12-23T02:39:56Z",
   "backfillUpdatedAt": "2026-12-21",
   "backfillErrors": {},
   "methodology": "For each trading date: EOD close divided by the latest already-filed rolling-four-quarter EPS, operating cash flow per share, and revenue per share. Per-share denominators use the average diluted weighted shares of the same four quarters.",
