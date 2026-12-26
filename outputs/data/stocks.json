@@ -1,6 +1,6 @@
 {
   "source": "Yahoo Finance EOD + point-in-time filing TTM; Finviz supplemental metrics",
-  "updatedAt": "2026-12-25T02:40:36Z",
+  "updatedAt": "2026-12-26T02:28:05Z",
   "sourceByTicker": {
     "NVDA": "Finviz",
     "AAPL": "Finviz",
@@ -796,7 +796,7 @@
       "ink": "#16834c",
       "cap": "860B",
       "pe": "10.2",
-      "fpe": "3.6",
+      "fpe": "3.7",
       "peg": "0.1",
       "ps": "6.5",
       "pcf": "9.7",
