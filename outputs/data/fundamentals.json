@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-21T07:15:21Z",
+  "updatedAt": "2026-12-27T07:11:37Z",
   "companies": {
     "NVDA": {
       "status": "ready",
       "company": "NVIDIA",
-      "fiscalPeriodEnd": "2026-07-31",
-      "revenueTTM": 302969000000.0,
-      "operatingCashflowTTM": 134360000000.0,
-      "fcfTTM": 127006000000.0,
-      "netIncomeTTM": 192879000000.0,
-      "fcfMarginTTM": 0.41920460509161,
+      "fiscalPeriodEnd": "2026-10-31",
+      "revenueTTM": 361807000000.0,
+      "operatingCashflowTTM": 158863000000.0,
+      "fcfTTM": 148723000000.0,
+      "netIncomeTTM": 226256000000.0,
+      "fcfMarginTTM": 0.4110561708314101,
       "fcfMargin3yMedian": 0.44770258129648327,
-      "normalizedFcfMargin": 0.4306037955735593,
+      "normalizedFcfMargin": 0.4257147350174394,
       "fcfMarginCycleMedian": 0.39128045429565855,
       "fcfMarginCycleYears": 7,
       "ttmWeight": 0.6,
@@ -23,9 +23,9 @@
       "fxRateToUsd": 1.0,
       "rationale": "AI 数据中心利润率出现结构性抬升；保留 40% 三年中位数以避免只外推峰值。",
       "source": "Alpha Vantage INCOME_STATEMENT + CASH_FLOW（公司申报财报）",
-      "revenueTTMPriorYear": 165218000000.0,
-      "revenueLatestQuarter": 96221000000.0,
-      "revenueLatestQuarterPriorYear": 46743000000.0,
+      "revenueTTMPriorYear": 187142000000.0,
+      "revenueLatestQuarter": 115844000000.0,
+      "revenueLatestQuarterPriorYear": 57006000000.0,
       "displayScenarioTargetMargin": 0.46,
       "analystConsensus": {
         "source": "Alpha Vantage EARNINGS_ESTIMATES",
@@ -61,10 +61,10 @@
           }
         ]
       },
-      "cashAndShortTermInvestmentsUsd": 71565000000.0,
-      "totalDebtUsd": 34366000000.0,
-      "equityValueAdjustmentUsd": 37199000000.0,
-      "balanceSheetPeriodEnd": "2026-07-26",
+      "cashAndShortTermInvestmentsUsd": 78211000000.0,
+      "totalDebtUsd": 32371000000.0,
+      "equityValueAdjustmentUsd": 45840000000.0,
+      "balanceSheetPeriodEnd": "2026-10-25",
       "balanceSheetAdjustmentSource": "SEC Company Facts: cash + current marketable securities - debt"
     },
     "AAPL": {
@@ -522,14 +522,14 @@
     "MU": {
       "status": "ready",
       "company": "Micron",
-      "fiscalPeriodEnd": "2026-08-31",
-      "revenueTTM": 133188000000.0,
-      "operatingCashflowTTM": 89675000000.0,
-      "fcfTTM": 58963000000.0,
-      "netIncomeTTM": 84969000000.0,
-      "fcfMarginTTM": 0.4427050485028681,
+      "fiscalPeriodEnd": "2026-11-30",
+      "revenueTTM": 183158000000.0,
+      "operatingCashflowTTM": 129512000000.0,
+      "fcfTTM": 90979000000.0,
+      "netIncomeTTM": 126940000000.0,
+      "fcfMarginTTM": 0.4967241398137128,
       "fcfMargin3yMedian": 0.04462518058751137,
-      "normalizedFcfMargin": 0.18395313435788624,
+      "normalizedFcfMargin": 0.20285981631668185,
       "fcfMarginCycleMedian": 0.04462518058751137,
       "fcfMarginCycleYears": 7,
       "ttmWeight": 0.35,
@@ -541,9 +541,9 @@
       "fxRateToUsd": 1.0,
       "rationale": "存储价格周期显著，三年中位数为主以降低周期高低点影响。",
       "source": "Alpha Vantage INCOME_STATEMENT + CASH_FLOW（公司申报财报）",
-      "revenueTTMPriorYear": 37378000000.0,
-      "revenueLatestQuarter": 54229000000.0,
-      "revenueLatestQuarterPriorYear": 11315000000.0,
+      "revenueTTMPriorYear": 42312000000.0,
+      "revenueLatestQuarter": 63613000000.0,
+      "revenueLatestQuarterPriorYear": 13643000000.0,
       "analystConsensus": {
         "source": "Alpha Vantage EARNINGS_ESTIMATES",
         "updatedAt": "2026-12-23T08:59:21.645691Z",
@@ -578,23 +578,23 @@
           }
         ]
       },
-      "cashAndShortTermInvestmentsUsd": 38391000000.0,
+      "cashAndShortTermInvestmentsUsd": 62508000000.0,
       "totalDebtUsd": 3149000000.0,
-      "equityValueAdjustmentUsd": 35242000000.0,
-      "balanceSheetPeriodEnd": "2026-09-03",
+      "equityValueAdjustmentUsd": 59359000000.0,
+      "balanceSheetPeriodEnd": "2026-12-03",
       "balanceSheetAdjustmentSource": "SEC Company Facts: cash + current marketable securities - debt"
     },
     "AVGO": {
       "status": "ready",
       "company": "Broadcom",
-      "fiscalPeriodEnd": "2026-07-31",
-      "revenueTTM": 89104000000.0,
-      "operatingCashflowTTM": 40653000000.0,
-      "fcfTTM": 39403000000.0,
-      "netIncomeTTM": 38265000000.0,
-      "fcfMarginTTM": 0.44221359310468666,
+      "fiscalPeriodEnd": "2026-10-31",
+      "revenueTTM": 106531000000.0,
+      "operatingCashflowTTM": 47239000000.0,
+      "fcfTTM": 45281000000.0,
+      "netIncomeTTM": 45466000000.0,
+      "fcfMarginTTM": 0.4250499854502445,
       "fcfMargin3yMedian": 0.4212750637844945,
-      "normalizedFcfMargin": 0.4338381813766098,
+      "normalizedFcfMargin": 0.4235400167839445,
       "fcfMarginCycleMedian": 0.4852823315118397,
       "fcfMarginCycleYears": 7,
       "ttmWeight": 0.6,
@@ -606,9 +606,9 @@
       "fxRateToUsd": 1.0,
       "rationale": "基础设施软件整合与半导体业务并行，当前现金转化权重略高。",
       "source": "Alpha Vantage INCOME_STATEMENT + CASH_FLOW（公司申报财报）",
-      "revenueTTMPriorYear": 59926000000.0,
-      "revenueLatestQuarter": 29591000000.0,
-      "revenueLatestQuarterPriorYear": 15952000000.0,
+      "revenueTTMPriorYear": 63887000000.0,
+      "revenueLatestQuarter": 35442000000.0,
+      "revenueLatestQuarterPriorYear": 18015000000.0,
       "analystConsensus": {
         "source": "Alpha Vantage EARNINGS_ESTIMATES",
         "updatedAt": "2026-12-23T08:59:34.718425Z",
@@ -643,10 +643,10 @@
           }
         ]
       },
-      "cashAndShortTermInvestmentsUsd": 23975000000.0,
-      "totalDebtUsd": 61671000000.0,
-      "equityValueAdjustmentUsd": -37696000000.0,
-      "balanceSheetPeriodEnd": "2026-08-02",
+      "cashAndShortTermInvestmentsUsd": 28624000000.0,
+      "totalDebtUsd": 57223000000.0,
+      "equityValueAdjustmentUsd": -28599000000.0,
+      "balanceSheetPeriodEnd": "2026-11-01",
       "balanceSheetAdjustmentSource": "SEC Company Facts: cash + current marketable securities - debt"
     },
     "AMD": {
@@ -719,10 +719,10 @@
       "status": "ready",
       "company": "SK hynix",
       "fiscalPeriodEnd": "2026-09-30",
-      "revenueTTM": 201935224012.9024,
-      "operatingCashflowTTM": 125053355378.19391,
-      "fcfTTM": 92253590020.28679,
-      "netIncomeTTM": 141630990756.08765,
+      "revenueTTM": 202086738306.01456,
+      "operatingCashflowTTM": 125147184331.68158,
+      "fcfTTM": 92322808937.13156,
+      "netIncomeTTM": 141737258097.7665,
       "fcfMarginTTM": 0.45684743942637934,
       "fcfMargin3yMedian": 0.19840848634054134,
       "fcfMarginCycleMedian": 0.1700322890998682,
@@ -734,47 +734,13 @@
       "equityRiskPremium": 0.05,
       "reportingCurrency": "KRW",
       "modelCurrency": "USD",
-      "fxRateToUsd": 0.0007497488176721068,
+      "fxRateToUsd": 0.0007503113627291989,
       "beta": 2.485,
       "costOfEquity": 0.16675,
       "rationale": "DRAM 与 NAND 周期显著，TTM 权重 35%，三年中位数权重 65%。",
       "source": "Yahoo Finance 000660.KS K-IFRS statements; FY2021 cycle input from Korean DART annual report; KRW translated at latest KRW/USD",
       "sourceUrl": null,
-      "availableFrom": "2026-11-14",
-      "analystConsensus": {
-        "source": "Alpha Vantage EARNINGS_ESTIMATES",
-        "updatedAt": "2026-12-23T09:00:00.870499Z",
-        "basisPeriodEnd": "2026-09-30",
-        "revenueCagr": 0.8381758446399534,
-        "next12MonthGrowth": 0.9099572029339928,
-        "suspectFiscalYearLabel": false,
-        "growthPath": [
-          0.9099572029339928,
-          0.6333048019559953,
-          0.3566524009779976,
-          0.08,
-          0.06
-        ],
-        "consensusYears": 1,
-        "farGrowth": {
-          "year4": 0.08,
-          "year5": 0.06,
-          "basis": "company-specific"
-        },
-        "analystCount": 38,
-        "estimates": [
-          {
-            "periodEnd": "2026-12-31",
-            "revenue": 274151210108.28345,
-            "analystCount": 38
-          },
-          {
-            "periodEnd": "2027-12-31",
-            "revenue": 432526363971.81635,
-            "analystCount": 46
-          }
-        ]
-      }
+      "availableFrom": "2026-11-14"
     },
     "NFLX": {
       "status": "ready",
