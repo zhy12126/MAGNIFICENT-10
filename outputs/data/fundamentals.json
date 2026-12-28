@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T07:11:37Z",
+  "updatedAt": "2026-12-28T08:03:18Z",
   "companies": {
     "NVDA": {
       "status": "ready",
@@ -719,10 +719,10 @@
       "status": "ready",
       "company": "SK hynix",
       "fiscalPeriodEnd": "2026-09-30",
-      "revenueTTM": 202086738306.01456,
-      "operatingCashflowTTM": 125147184331.68158,
-      "fcfTTM": 92322808937.13156,
-      "netIncomeTTM": 141737258097.7665,
+      "revenueTTM": 201005394839.14813,
+      "operatingCashflowTTM": 124477535787.15973,
+      "fcfTTM": 91828799943.1532,
+      "netIncomeTTM": 140978837929.57373,
       "fcfMarginTTM": 0.45684743942637934,
       "fcfMargin3yMedian": 0.19840848634054134,
       "fcfMarginCycleMedian": 0.1700322890998682,
@@ -734,7 +734,7 @@
       "equityRiskPremium": 0.05,
       "reportingCurrency": "KRW",
       "modelCurrency": "USD",
-      "fxRateToUsd": 0.0007503113627291989,
+      "fxRateToUsd": 0.0007462965307961194,
       "beta": 2.485,
       "costOfEquity": 0.16675,
       "rationale": "DRAM 与 NAND 周期显著，TTM 权重 35%，三年中位数权重 65%。",
