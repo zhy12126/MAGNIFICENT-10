@@ -11336,6 +11336,16 @@
         "ttmPeriodEnd": "2026-10-25",
         "ttmAvailableFrom": "2026-12-09",
         "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
+      },
+      {
+        "date": "2026-12-31",
+        "price": 134.85,
+        "pe": 14.5093,
+        "pcf": 20.6644,
+        "ps": 9.0732,
+        "ttmPeriodEnd": "2026-10-25",
+        "ttmAvailableFrom": "2026-12-09",
+        "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
       }
     ],
     "AAPL": [
@@ -22979,6 +22989,16 @@
         "pe": 37.9219,
         "pcf": 34.5446,
         "ps": 10.4676,
+        "ttmPeriodEnd": "2026-09-26",
+        "ttmAvailableFrom": "2026-11-03",
+        "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
+      },
+      {
+        "date": "2026-12-31",
+        "price": 337.33,
+        "pe": 37.6263,
+        "pcf": 34.2753,
+        "ps": 10.386,
         "ttmPeriodEnd": "2026-09-26",
         "ttmAvailableFrom": "2026-11-03",
         "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
@@ -34697,6 +34717,16 @@
         "ttmPeriodEnd": "2026-09-30",
         "ttmAvailableFrom": "2026-10-28",
         "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
+      },
+      {
+        "date": "2026-12-31",
+        "price": 457.31,
+        "pe": 23.8898,
+        "pcf": 17.3955,
+        "ps": 9.8356,
+        "ttmPeriodEnd": "2026-09-30",
+        "ttmAvailableFrom": "2026-10-28",
+        "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
       }
     ],
     "GOOGL": [
@@ -46412,6 +46442,16 @@
         "ttmPeriodEnd": "2026-09-30",
         "ttmAvailableFrom": "2026-10-29",
         "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
+      },
+      {
+        "date": "2026-12-31",
+        "price": 281.25,
+        "pe": 14.6611,
+        "pcf": 19.2457,
+        "ps": 7.3347,
+        "ttmPeriodEnd": "2026-09-30",
+        "ttmAvailableFrom": "2026-10-29",
+        "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
       }
     ],
     "AMZN": [
@@ -58105,6 +58145,16 @@
         "pe": 21.9511,
         "pcf": 17.5791,
         "ps": 3.7102,
+        "ttmPeriodEnd": "2026-09-30",
+        "ttmAvailableFrom": "2026-10-30",
+        "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
+      },
+      {
+        "date": "2026-12-31",
+        "price": 270.02,
+        "pe": 21.8041,
+        "pcf": 17.4614,
+        "ps": 3.6854,
         "ttmPeriodEnd": "2026-09-30",
         "ttmAvailableFrom": "2026-10-30",
         "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
@@ -69802,6 +69852,16 @@
         "pe": 24.0776,
         "pcf": 13.6139,
         "ps": 7.4991,
+        "ttmPeriodEnd": "2026-09-30",
+        "ttmAvailableFrom": "2026-10-22",
+        "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
+      },
+      {
+        "date": "2026-12-31",
+        "price": 703.13,
+        "pe": 24.0073,
+        "pcf": 13.5741,
+        "ps": 7.4772,
         "ttmPeriodEnd": "2026-09-30",
         "ttmAvailableFrom": "2026-10-22",
         "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
@@ -81519,6 +81579,16 @@
         "pe": 425.9267,
         "pcf": 73.2566,
         "ps": 13.2341,
+        "ttmPeriodEnd": "2026-09-30",
+        "ttmAvailableFrom": "2026-10-22",
+        "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
+      },
+      {
+        "date": "2026-12-31",
+        "price": 389.99,
+        "pe": 428.6194,
+        "pcf": 73.7197,
+        "ps": 13.3178,
         "ttmPeriodEnd": "2026-09-30",
         "ttmAvailableFrom": "2026-10-22",
         "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
@@ -97004,6 +97074,16 @@
         "ttmPeriodEnd": "2026-09-30",
         "ttmAvailableFrom": "2026-10-15",
         "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
+      },
+      {
+        "date": "2026-12-31",
+        "price": 339.09,
+        "pe": 21.821,
+        "pcf": 18.0356,
+        "ps": 11.5621,
+        "ttmPeriodEnd": "2026-09-30",
+        "ttmAvailableFrom": "2026-10-15",
+        "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
       }
     ],
     "MU": [
@@ -108338,6 +108418,16 @@
         "pe": 6.2925,
         "pcf": 6.1676,
         "ps": 4.361,
+        "ttmPeriodEnd": "2026-12-03",
+        "ttmAvailableFrom": "2026-12-18",
+        "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
+      },
+      {
+        "date": "2026-12-31",
+        "price": 680.03,
+        "pe": 6.1286,
+        "pcf": 6.0069,
+        "ps": 4.2474,
         "ttmPeriodEnd": "2026-12-03",
         "ttmAvailableFrom": "2026-12-18",
         "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
@@ -122501,6 +122591,16 @@
         "ttmPeriodEnd": "2026-09-30",
         "ttmAvailableFrom": "2026-11-14",
         "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
+      },
+      {
+        "date": "2026-12-31",
+        "price": 115.24,
+        "pe": 5.839,
+        "pcf": 6.6128,
+        "ps": 4.0953,
+        "ttmPeriodEnd": "2026-09-30",
+        "ttmAvailableFrom": "2026-11-14",
+        "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
       }
     ],
     "AVGO": [
@@ -133835,6 +133935,16 @@
         "pe": 42.2862,
         "pcf": 40.6992,
         "ps": 18.0471,
+        "ttmPeriodEnd": "2026-11-01",
+        "ttmAvailableFrom": "2026-12-16",
+        "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
+      },
+      {
+        "date": "2026-12-31",
+        "price": 386.85,
+        "pe": 41.5515,
+        "pcf": 39.9921,
+        "ps": 17.7335,
         "ttmPeriodEnd": "2026-11-01",
         "ttmAvailableFrom": "2026-12-16",
         "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
@@ -145481,6 +145591,16 @@
         "pe": 102.5388,
         "pcf": 85.6343,
         "ps": 17.1941,
+        "ttmPeriodEnd": "2026-09-26",
+        "ttmAvailableFrom": "2026-11-04",
+        "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
+      },
+      {
+        "date": "2026-12-31",
+        "price": 466.37,
+        "pe": 101.0908,
+        "pcf": 84.425,
+        "ps": 16.9513,
         "ttmPeriodEnd": "2026-09-26",
         "ttmAvailableFrom": "2026-11-04",
         "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
@@ -157201,6 +157321,16 @@
         "ttmPeriodEnd": "2026-09-30",
         "ttmAvailableFrom": "2026-10-21",
         "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
+      },
+      {
+        "date": "2026-12-31",
+        "price": 62.34,
+        "pe": 18.0481,
+        "pcf": 21.6531,
+        "ps": 5.3587,
+        "ttmPeriodEnd": "2026-09-30",
+        "ttmAvailableFrom": "2026-10-21",
+        "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
       }
     ],
     "MCD": [
@@ -168838,6 +168968,16 @@
         "ttmPeriodEnd": "2026-09-30",
         "ttmAvailableFrom": "2026-11-06",
         "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
+      },
+      {
+        "date": "2026-12-31",
+        "price": 288.55,
+        "pe": 22.8502,
+        "pcf": 18.7755,
+        "ps": 7.3984,
+        "ttmPeriodEnd": "2026-09-30",
+        "ttmAvailableFrom": "2026-11-06",
+        "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
       }
     ],
     "PLTR": [
@@ -180452,6 +180592,16 @@
         "pe": 149.1242,
         "pcf": 133.543,
         "ps": 75.073,
+        "ttmPeriodEnd": "2026-09-30",
+        "ttmAvailableFrom": "2026-11-03",
+        "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
+      },
+      {
+        "date": "2026-12-31",
+        "price": 210.54,
+        "pe": 147.4573,
+        "pcf": 132.0503,
+        "ps": 74.2338,
         "ttmPeriodEnd": "2026-09-30",
         "ttmAvailableFrom": "2026-11-03",
         "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
@@ -192170,6 +192320,16 @@
         "ttmPeriodEnd": "2026-09-30",
         "ttmAvailableFrom": "2026-10-29",
         "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
+      },
+      {
+        "date": "2026-12-31",
+        "price": 1326.73,
+        "pe": 43.0822,
+        "pcf": 38.7728,
+        "ps": 13.7425,
+        "ttmPeriodEnd": "2026-09-30",
+        "ttmAvailableFrom": "2026-10-29",
+        "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
       }
     ],
     "ORCL": [
@@ -203534,6 +203694,16 @@
         "pe": 19.0461,
         "pcf": 6.5899,
         "ps": 4.3432,
+        "ttmPeriodEnd": "2026-11-30",
+        "ttmAvailableFrom": "2026-12-15",
+        "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
+      },
+      {
+        "date": "2026-12-31",
+        "price": 111.04,
+        "pe": 18.6464,
+        "pcf": 6.4516,
+        "ps": 4.2521,
         "ttmPeriodEnd": "2026-11-30",
         "ttmAvailableFrom": "2026-12-15",
         "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
@@ -215254,10 +215424,20 @@
         "ttmPeriodEnd": "2026-09-30",
         "ttmAvailableFrom": "2026-10-23",
         "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
+      },
+      {
+        "date": "2026-12-31",
+        "price": 298.79,
+        "pe": 16.6705,
+        "pcf": 11.5909,
+        "ps": 4.6534,
+        "ttmPeriodEnd": "2026-09-30",
+        "ttmAvailableFrom": "2026-10-23",
+        "valuationMethod": "daily EOD close / shared point-in-time filing TTM per-share denominator"
       }
     ]
   },
-  "updatedAt": "2026-12-31T02:52:15Z",
+  "updatedAt": "2027-01-01T02:57:42Z",
   "backfillUpdatedAt": "2026-12-27",
   "backfillErrors": {},
   "methodology": "For each trading date: EOD close divided by the latest already-filed rolling-four-quarter EPS, operating cash flow per share, and revenue per share. Per-share denominators use the average diluted weighted shares of the same four quarters.",
